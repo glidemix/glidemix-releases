@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.7.0 Beta · 27 Dec 2026
+- **Timeline, Stretch beats:** right-click a song > Beat grid > Stretch beats, then drag a hit in the waveform to its beat line. The sound before and after it is stretched or pressed together, by up to 32 %; the beats on either side stay where they are. Shift moves the rest of the song along, Alt (Option) places the hit freely. Works during playback and in the export, one undo step per drag. In an exported test mix, a hit dragged by 77 ms played 77 ms later and its neighbours stayed within 0.2 ms.
+- **Beatgrid editor, Drag beats:** beat lines can be dragged onto the hits: this beat, from here on, or the whole grid. The beats are kept with the song, in every project.
+- Both work on songs set to Smart. Locked and Fixed songs say why they cannot be changed. The editor and the timeline show the same beats.
+
 ### v2.6.0 Beta · 27 Dec 2026
 - **Beatgrid editor:** on a song that follows its own beats, the lines, bar numbers, loops, beat jumps, cue snapping, metronome and phrases use the same beats as playback. Before, the editor drew a straight grid beside them.
 - **Smart | Fixed:** a switch in the Beatgrid editor for each song. Smart follows the song's own beats (as before), Fixed plays it with one constant BPM. Each side keeps its own edits. Phrases keep their place in the music on both sides; a phrase can get another name on Fixed, and the automatic cue points can differ.
