@@ -8,6 +8,13 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.6.0 Beta · 27 Dec 2026
+- **Beatgrid editor:** on a song that follows its own beats, the lines, bar numbers, loops, beat jumps, cue snapping, metronome and phrases use the same beats as playback. Before, the editor drew a straight grid beside them.
+- **Smart | Fixed:** a switch in the Beatgrid editor for each song. Smart follows the song's own beats (as before), Fixed plays it with one constant BPM. Each side keeps its own edits. Phrases keep their place in the music on both sides; a phrase can get another name on Fixed, and the automatic cue points can differ.
+- **Transitions:** new option "Mix at the start of the next song". The next song's IN goes on its bar 1, so the length you set is the length you hear. Adding or reordering songs and Mix Now leave an IN you set by hand; choosing the transition from a list moves it, with the later songs, in one undo step.
+- **Analysis, live drummers:** a passage counted in double time no longer adds false beats to the beat map, and the BPM comes from the song's own beats when the constant grid was a few percent off. Songs already in your library keep their result until you reanalyze them.
+- **Fixed:** several songs opened or imported before they were analysed started the mix minutes in, each beside the beat, and only the first one was analysed on import. They now join together, in the order you opened them, from 0:00 and on the beat, as one undo step.
+
 ### v2.5.2 Beta · 27 Dec 2026
 - **Fixed, Windows:** reading a song's tags kept every other reader of that file out. During the first analysis two parts of GlideMix read a song at the same moment, one got nothing, and the song showed GlideMix's own cue points instead of the ones in the file until the next start. All parts can read a song at the same time now.
 - **Fixed:** a mouse wheel step too small to move a list (a finely stepped wheel, some touchpads) left the list "scrolling", and the next click in it did nothing. Preferences, the song list, Samples, Main FX and the other lists.

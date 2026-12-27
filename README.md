@@ -68,6 +68,14 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.6.0: beatgrids for songs played by hand, and a mix at the start of the next song**
+
+- **The real beats in the Beatgrid editor:** when a drummer speeds up and slows down, the lines sit on the beats you hear.
+- **Smart or Fixed** for each song: Smart follows the beats of the song, Fixed is one steady BPM. Each side keeps your edits.
+- **Mix at the start of the next song:** a new tick for your own transitions, so 8 bars are 8 bars.
+- **Better BPM** for songs with a live drummer.
+- **Fixed:** several new songs opened at once could start the mix minutes in and beside the beat.
+
 **New in 2.5.2: two quick fixes**
 
 - **Cue points from your music files on Windows** (Serato, Mixed In Key) show right after the first analysis, not only after a restart.
