@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.5.1 Beta · 27 Dec 2026
+- **Preferences > Transitions:** opens on the transition Mix Now uses, with the list scrolled to it, instead of the first built-in one. While a transition has unsaved changes, the bottom line of the window says so instead of "Changes are saved automatically."
+- **Follow tracks in new projects:** new setting, off by default. Opened projects, recovered sessions and imported MixMeister projects keep their own tempo setting.
+- **Fixed:** the first click in a section of the Transitions page scrolled the page away under the mouse. A clicked Name field lost the keyboard that way, and the first word typed was gone. The Tab key still scrolls to a section.
+
 ### v2.5.0 Beta · 26 Dec 2026
 - **Live, layouts:** 2 decks vertical, 4 decks vertical and Browse (one player for all decks, a tall library), beside the 2 and 4 decks layouts. Changing the layout never stops a deck you can still see.
 - **Live, decks:** 2 decks view shows A or C and B or D; a hidden deck plays on. Crossfader sides (left, right, off) for every deck under the crossfader. Eject on the artwork of a paused deck. A click on the crossfader's track moves it there.

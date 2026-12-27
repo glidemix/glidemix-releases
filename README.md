@@ -68,6 +68,12 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.5.1: your own transition is easy to find**
+
+- **Preferences > Transitions** opens on the transition Mix Now uses, and tells you when a change is not saved yet.
+- **Follow tracks in new projects:** turn it on once and the tempo line of every new mix follows your songs. Off until you turn it on.
+- **Fixed:** the Transitions page jumped at the first click, and a name typed right after that lost its first word.
+
 **New in 2.5.0: your Live layout, your decks, your controller**
 
 - **Three new Live layouts:** 2 decks vertical, 4 decks vertical and Browse, with one player and a tall music library.
