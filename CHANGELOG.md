@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.5.2 Beta · 27 Dec 2026
+- **Fixed, Windows:** reading a song's tags kept every other reader of that file out. During the first analysis two parts of GlideMix read a song at the same moment, one got nothing, and the song showed GlideMix's own cue points instead of the ones in the file until the next start. All parts can read a song at the same time now.
+- **Fixed:** a mouse wheel step too small to move a list (a finely stepped wheel, some touchpads) left the list "scrolling", and the next click in it did nothing. Preferences, the song list, Samples, Main FX and the other lists.
+
 ### v2.5.1 Beta · 27 Dec 2026
 - **Preferences > Transitions:** opens on the transition Mix Now uses, with the list scrolled to it, instead of the first built-in one. While a transition has unsaved changes, the bottom line of the window says so instead of "Changes are saved automatically."
 - **Follow tracks in new projects:** new setting, off by default. Opened projects, recovered sessions and imported MixMeister projects keep their own tempo setting.
