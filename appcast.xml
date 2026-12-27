@@ -6,6 +6,29 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 2.5.1</title>
+      <pubDate>Sun, 27 Dec 2026 11:48:26 +0000</pubDate>
+      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.5.1</link>
+      <sparkle:version>2.5.1</sparkle:version>
+      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>GlideMix Studio Beta v2.5.1 · Your own transition, easy to find</h2>
+<h3>New in Preferences &gt; Transitions</h3>
+<ul>
+<li><b>Opens on the transition Mix Now uses</b>, so your own one is right there instead of the first built-in one.</li>
+<li><b>Tells you what is not saved</b>: change a transition, and the line at the bottom of the window reminds you to click Save.</li>
+<li><b>Follow tracks in new projects</b>: turn it on once and every new mix starts with the tempo line following your songs. It is off until you turn it on. Projects you open keep their own setting.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>The Transitions page jumped at the first click, and a name typed right after that lost its first word.</li>
+</ul>
+<p><b>Your licence covers it</b>: every Beta version is included.</p>
+<p>How it works: the <a href="https://glidemix.com/manual">manual</a>. Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
+<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.5.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.5.1-x64-setup.exe` · source `GlideMix-2.5.1-source.tar.xz` (GPL).</p>]]></description>
+      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.5.1/GlideMix-Beta-v2.5.1.dmg" sparkle:edSignature="zsztrNRctVcGPX8p0y3dVPmiMar6b3JqAKEE3qDPKHBNGjTP11NkI1E5/J+ci5c80e0N4oSZN5oTLq/P40HbAg==" length="603713024" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 2.5.0</title>
       <pubDate>Sat, 26 Dec 2026 19:06:47 +0000</pubDate>
       <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.5.0</link>
