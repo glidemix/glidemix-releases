@@ -8,6 +8,12 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.7.1 Beta · 28 Dec 2026
+- **Loops, one line:** a song with repeats (select a part, Cmd/Ctrl+D) keeps ONE automation line across all its loops: volume, the three EQ bands, Color and the lines of effects and plug-ins, also under a transition. Dragging a point or a piece moves the one line. Before, each loop carried a piece of its own.
+- **Loops after the OUT marker:** a repeat made after a song's OUT marker only adds sound. The song gets longer under the transition; the next song, the rest of the mix and the transition's fade stay where they are. A repeat before the OUT marker moves the rest of the mix later, as before. Mixes saved with older versions open as they were.
+- **Project tab:** a looped song is one row. Before, it was listed once for every group of repeats.
+- **Fixed:** a selection that reached over two pieces of a looped song split its line in two when repeated; a marker of a looped song could be caught by a drag on the neighbouring piece.
+
 ### v2.7.0 Beta · 27 Dec 2026
 - **Timeline, Stretch beats:** right-click a song > Beat grid > Stretch beats, then drag a hit in the waveform to its beat line. The sound before and after it is stretched or pressed together, by up to 32 %; the beats on either side stay where they are. Shift moves the rest of the song along, Alt (Option) places the hit freely. Works during playback and in the export, one undo step per drag. In an exported test mix, a hit dragged by 77 ms played 77 ms later and its neighbours stayed within 0.2 ms.
 - **Beatgrid editor, Drag beats:** beat lines can be dragged onto the hits: this beat, from here on, or the whole grid. The beats are kept with the song, in every project.

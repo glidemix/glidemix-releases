@@ -68,6 +68,11 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.7.1: a looped song keeps one automation line**
+
+- **One line across all loops:** repeat a part of a song and the volume line, the EQ lines, Color and the effect lines run through all the loops as one line, also under a transition.
+- **A loop after the OUT marker only adds sound:** the song gets longer under the transition, the next song and the rest of the mix stay where they are.
+
 **New in 2.7.0: put single beats right by hand**
 
 - **Stretch beats on the timeline:** drag a hit that comes too early or too late to its beat line. The sound around it stretches, the beats beside it stay where they are.
