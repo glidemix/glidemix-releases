@@ -27,26 +27,5 @@
 <p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.8.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.0-x64-setup.exe` · source `GlideMix-2.8.0-source.tar.xz` (GPL).</p>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.8.0/GlideMix-Beta-v2.8.0.dmg" sparkle:edSignature="3zE+XtE7N3RKFV2pn2t5SCGvroJYAPTQKClKbz85QG1r0j+B3cyHp7l/LARGiW6tcXjcibXWqExGamqLR54PAg==" length="605154669" type="application/octet-stream"/>
     </item>
-    <item>
-      <title>GlideMix 2.7.2</title>
-      <pubDate>Tue, 29 Dec 2026 14:48:03 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.7.2</link>
-      <sparkle:version>2.7.2</sparkle:version>
-      <sparkle:shortVersionString>2.7.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>GlideMix Studio Beta v2.7.2 · Stems engine install on Windows</h2>
-<h3>Fixed</h3>
-<ul>
-<li><b>Installing the stems engine on Windows with OneDrive</b>: on some PCs the install stopped with &quot;OneDrive blocked a folder link (os error 448)&quot;. The install no longer uses that link. If you saw this message, update and click <b>Install stems engine</b> again.</li>
-</ul>
-<h3>New</h3>
-<ul>
-<li><b>An install log</b>: when the stems engine install does not finish, Preferences &gt; Stems shows <b>Show install log</b>. Send that file to support@glidemix.com and we see where it stopped.</li>
-</ul>
-<p><b>Your licence covers it</b>: every Beta version is included.</p>
-<p>Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
-<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.7.2.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.7.2-x64-setup.exe` · source `GlideMix-2.7.2-source.tar.xz` (GPL).</p>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.7.2/GlideMix-Beta-v2.7.2.dmg" sparkle:edSignature="554clscFP9Cn+G/u1p/8CajauxKaTKS+tg3xtyMe2m5irTo+SrGhGYCnbyIYbf1IOCkAIAbeP6EZZcl4pqbHBQ==" length="603829760" type="application/octet-stream"/>
-    </item>
   </channel>
 </rss>
