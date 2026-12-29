@@ -8,6 +8,10 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.7.2 Beta · 29 Dec 2026
+- **Fixed, stems engine install on Windows with OneDrive:** on some PCs the install stopped with "OneDrive blocked a folder link (os error 448)". The Python that the engine runs on was reached through a folder link that OneDrive's file filter can refuse. The install now uses the real folder and removes the link, so nothing starts through it any more.
+- **Install log:** every stems engine install writes `glidemix-stems-install.log` beside the engine (GlideMix version, system, each step with its time, the result). When an install does not finish, Preferences > Stems shows **Show install log**, which opens the folder with the file selected.
+
 ### v2.7.1 Beta · 28 Dec 2026
 - **Loops, one line:** a song with repeats (select a part, Cmd/Ctrl+D) keeps ONE automation line across all its loops: volume, the three EQ bands, Color and the lines of effects and plug-ins, also under a transition. Dragging a point or a piece moves the one line. Before, each loop carried a piece of its own.
 - **Loops after the OUT marker:** a repeat made after a song's OUT marker only adds sound. The song gets longer under the transition; the next song, the rest of the mix and the transition's fade stay where they are. A repeat before the OUT marker moves the rest of the mix later, as before. Mixes saved with older versions open as they were.

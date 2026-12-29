@@ -68,6 +68,11 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**Fixed in 2.7.2: installing the stems engine on Windows**
+
+- **Windows with OneDrive:** on some PCs the install stopped with "OneDrive blocked a folder link (os error 448)". The install no longer uses that link.
+- **An install log:** when the stems engine install does not finish, Preferences > Stems shows **Show install log**, a file to send to support.
+
 **New in 2.7.1: a looped song keeps one automation line**
 
 - **One line across all loops:** repeat a part of a song and the volume line, the EQ lines, Color and the effect lines run through all the loops as one line, also under a transition.
