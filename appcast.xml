@@ -26,24 +26,5 @@
 <p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.7.2.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.7.2-x64-setup.exe` · source `GlideMix-2.7.2-source.tar.xz` (GPL).</p>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.7.2/GlideMix-Beta-v2.7.2.dmg" sparkle:edSignature="554clscFP9Cn+G/u1p/8CajauxKaTKS+tg3xtyMe2m5irTo+SrGhGYCnbyIYbf1IOCkAIAbeP6EZZcl4pqbHBQ==" length="603829760" type="application/octet-stream"/>
     </item>
-    <item>
-      <title>GlideMix 2.7.1</title>
-      <pubDate>Mon, 28 Dec 2026 07:06:33 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.7.1</link>
-      <sparkle:version>2.7.1</sparkle:version>
-      <sparkle:shortVersionString>2.7.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>GlideMix Studio Beta v2.7.1 · A looped song keeps one automation line</h2>
-<h3>New</h3>
-<ul>
-<li><b>One line across all loops</b>: repeat a part of a song (select it, Cmd/Ctrl+D) and the volume line, the EQ lines, Color and the effect lines run through all the loops as one line, also under a transition. Drag a point and the whole line follows.</li>
-<li><b>A loop after the OUT marker only adds sound</b>: the song gets longer under the transition, the next song and the rest of the mix stay where they are. A loop before the OUT marker moves the rest of the mix later, as before.</li>
-<li>A looped song is one row in the Project tab.</li>
-</ul>
-<p><b>Your licence covers it</b>: every Beta version is included.</p>
-<p>How it works: the <a href="https://glidemix.com/manual#loop-lines">manual</a>. Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
-<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.7.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.7.1-x64-setup.exe` · source `GlideMix-2.7.1-source.tar.xz` (GPL).</p>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.7.1/GlideMix-Beta-v2.7.1.dmg" sparkle:edSignature="HE73O3S8QZE0+/OqT/B0oy2wMINfXxHTgTHQCYF2lnakWEuaYd9GAdcxRNL8EtRjQWAD3TEKo+mnDo+HMkg+Cg==" length="603841024" type="application/octet-stream"/>
-    </item>
   </channel>
 </rss>
