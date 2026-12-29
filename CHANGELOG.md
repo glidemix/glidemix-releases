@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.8.0 Beta · 29 Dec 2026
+- **Mac, signed and notarized by Apple:** the app and its disk image carry a Developer ID signature and Apple's notarization. A fresh download opens with a double-click and one click on Open; "Open Anyway" in System Settings is no longer needed.
+- **Updating on a Mac:** the update from an older Beta installs as usual. macOS may ask once more for the microphone and the music folders, because the signature changed. Library, settings and licence stay.
+- **Windows:** nothing changed besides the version number.
+
 ### v2.7.2 Beta · 29 Dec 2026
 - **Fixed, stems engine install on Windows with OneDrive:** on some PCs the install stopped with "OneDrive blocked a folder link (os error 448)". The Python that the engine runs on was reached through a folder link that OneDrive's file filter can refuse. The install now uses the real folder and removes the link, so nothing starts through it any more.
 - **Install log:** every stems engine install writes `glidemix-stems-install.log` beside the engine (GlideMix version, system, each step with its time, the result). When an install does not finish, Preferences > Stems shows **Show install log**, which opens the folder with the file selected.

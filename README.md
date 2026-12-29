@@ -68,6 +68,11 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.8.0: the Mac version is signed and notarized by Apple**
+
+- **Opens like any other Mac app:** drag GlideMix to Applications, double-click it and click Open. The detour through System Settings > Privacy & Security is gone.
+- **Updating from an older Beta:** macOS may ask once more for the microphone and for your music folders, because the signature is new. Your library, settings and licence stay.
+
 **Fixed in 2.7.2: installing the stems engine on Windows**
 
 - **Windows with OneDrive:** on some PCs the install stopped with "OneDrive blocked a folder link (os error 448)". The install no longer uses that link.
@@ -768,8 +773,8 @@ A licence removes the limits for good — **[GlideMix – €49](https://buy.pol
 
 **Beta price: €49 instead of €89** while GlideMix is in Beta; the normal price of €89 starts when the Beta ends. After buying, open **Access purchase** in the order email to see your key, then enter it in GlideMix under **Help → Licence…**.
 
-**macOS:** open the DMG and drag GlideMix to Applications. GlideMix is not yet signed by Apple,
-so the first time: open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+**macOS:** open the DMG and drag GlideMix to Applications. GlideMix is signed and notarized by Apple (from Beta 2.8.0):
+double-click it and click **Open**.
 
 **Windows:** run the setup. If SmartScreen warns, click **More info → Run anyway**.
 
