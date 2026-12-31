@@ -14,7 +14,7 @@
   &nbsp;·&nbsp; <a href="../../releases/latest"><b>⬇ Download the latest version</b></a>
   &nbsp;·&nbsp; <a href="https://discord.gg/EvWwBAvfuE"><b>💬 Join us on Discord</b></a>
   &nbsp;·&nbsp; <a href="https://www.reddit.com/r/GlideMix/"><b>r/GlideMix on Reddit</b></a>
-  &nbsp;·&nbsp; Beta · free demo · €49 one-time (Beta price, normally €89)
+  &nbsp;·&nbsp; Beta · free demo · €49 + VAT one-time (introductory price until 1 May 2027, then €89 + VAT)
 </p>
 
 ---
@@ -67,6 +67,11 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - A new song is ready in about **a second**: beat grid, phrases, key, energy and colour waveforms. The beat grid comes from the **GlideMix Beat Detector**, our own beat model trained further on DJ music (bar 1 right on 96.5% of 370 test EDM songs), the same on Mac and Windows; on a Mac it runs on the graphics chip (Core ML).
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
+
+**Fixed in 2.8.1: a mix that starts at 0:00, names that keep every word**
+
+- **Your mix starts at 0:00:** when you added new songs and then one that was already analysed, the mix could start with minutes of silence and the songs changed places. Now they stay in the order you added them.
+- **Names keep their first word:** in some Preferences pages the page jumped at the first click, and a name with spaces, for example the stream name in Live broadcasting, lost its first word.
 
 **New in 2.8.0: the Mac version is signed and notarized by Apple**
 
@@ -769,9 +774,9 @@ Just download and run GlideMix on your Mac or PC, from **[Releases](../../releas
 
 Every download starts as the **free demo**: everything works, but every 2 minutes a voice says "Glide Mix demo"
 over the music, and exports are MP3 at 96 kbps, up to 20 minutes.
-A licence removes the limits for good — **[GlideMix – €49](https://buy.polar.sh/polar_cl_4uiOdwpksKcRSApaB9BWrDJ0Scu1AFet9FgtC4ZQyQJ)** ~~€89~~: everything unlocked, stems included. One-time payment, 3 computers, all 1.x updates.
+A licence removes the limits for good — **[GlideMix – €49 + VAT](https://buy.polar.sh/polar_cl_4uiOdwpksKcRSApaB9BWrDJ0Scu1AFet9FgtC4ZQyQJ)**: everything unlocked, stems included. One-time payment, 3 computers, all 1.x updates.
 
-**Beta price: €49 instead of €89** while GlideMix is in Beta; the normal price of €89 starts when the Beta ends. After buying, open **Access purchase** in the order email to see your key, then enter it in GlideMix under **Help → Licence…**.
+**Introductory price: €49 + VAT until 1 May 2027, then €89 + VAT.** With 19% German VAT that is €58.31 now and €105.91 later; the checkout shows the VAT for your country. After buying, open **Access purchase** in the order email to see your key, then enter it in GlideMix under **Help → Licence…**.
 
 **macOS:** open the DMG and drag GlideMix to Applications. GlideMix is signed and notarized by Apple (from Beta 2.8.0):
 double-click it and click **Open**.

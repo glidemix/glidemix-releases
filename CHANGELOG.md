@@ -8,6 +8,11 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.8.1 Beta · 31 Dec 2026
+- **Fixed, start of the mix:** songs still being analysed, followed by a song that was already analysed, could give a mix with minutes of silence at the start and the songs in another order. The finished song was taken for the whole mix and the waiting ones were put behind it. Now the waiting songs keep their place in front, and the mix starts at 0:00 with the first one. Mixes saved with a silent start are not changed.
+- **Fixed, Preferences:** on several pages (Live broadcasting, Music library, Audio, Appearance and others) the first click could make the page jump and take the keyboard away from a text field, so a name with spaces lost its first word. The page now scrolls by itself only when you move with the keyboard.
+- **Licence window:** the price is shown as €49 + VAT, with the total for Germany.
+
 ### v2.8.0 Beta · 29 Dec 2026
 - **Mac, signed and notarized by Apple:** the app and its disk image carry a Developer ID signature and Apple's notarization. A fresh download opens with a double-click and one click on Open; "Open Anyway" in System Settings is no longer needed.
 - **Updating on a Mac:** the update from an older Beta installs as usual. macOS may ask once more for the microphone and the music folders, because the signature changed. Library, settings and licence stay.
