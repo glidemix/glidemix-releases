@@ -23,27 +23,5 @@
 <p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.8.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.1-x64-setup.exe` · source `GlideMix-2.8.1-source.tar.xz` (GPL).</p>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.8.1/GlideMix-Beta-v2.8.1.dmg" sparkle:edSignature="nyOqaka4EjOInpNAB8wv4/3oSzhTksX9a7iMf3a4g7ax/Am2mYvKVfK/A9k7nur8t7KCftfeaTGHxu3R7oHWCQ==" length="605186413" type="application/octet-stream"/>
     </item>
-    <item>
-      <title>GlideMix 2.8.0</title>
-      <pubDate>Tue, 29 Dec 2026 18:52:43 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.8.0</link>
-      <sparkle:version>2.8.0</sparkle:version>
-      <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>GlideMix Studio Beta v2.8.0 · The Mac version is signed and notarized by Apple</h2>
-<h3>New on the Mac</h3>
-<ul>
-<li><b>Opens like any other Mac app</b>: the download is signed with an Apple Developer ID and notarized (checked) by Apple. Open the DMG, drag GlideMix into Applications, double-click, click <b>Open</b>. The old steps in System Settings &gt; Privacy &amp; Security &gt; <b>Open Anyway</b> are no longer needed.</li>
-<li><b>After this update, macOS may ask once more</b> whether GlideMix may use the microphone and your music folders. For macOS the Apple-signed app is a new app, so it forgets the earlier answers. Answer as before; your library, projects, settings and licence stay as they are.</li>
-</ul>
-<h3>Windows</h3>
-<ul>
-<li>Nothing changed in this update.</li>
-</ul>
-<p><b>Your licence covers it</b>: every Beta version is included.</p>
-<p>Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
-<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.8.0.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.0-x64-setup.exe` · source `GlideMix-2.8.0-source.tar.xz` (GPL).</p>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.8.0/GlideMix-Beta-v2.8.0.dmg" sparkle:edSignature="3zE+XtE7N3RKFV2pn2t5SCGvroJYAPTQKClKbz85QG1r0j+B3cyHp7l/LARGiW6tcXjcibXWqExGamqLR54PAg==" length="605154669" type="application/octet-stream"/>
-    </item>
   </channel>
 </rss>
