@@ -6,6 +6,25 @@
     <description>GlideMix updates</description>
     <language>en</language>
     <item>
+      <title>GlideMix 2.8.2</title>
+      <pubDate>Fri, 01 Jan 2027 14:01:20 +0000</pubDate>
+      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.8.2</link>
+      <sparkle:version>2.8.2</sparkle:version>
+      <sparkle:shortVersionString>2.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>GlideMix Studio Beta v2.8.2 · More reliable updates</h2>
+<p>This update is about the updater only.</p>
+<ul>
+<li><b>A second address for updates</b>: GlideMix looks for new versions on GitHub. When your computer could not reach it, &quot;Check for update&quot; only showed an error. Now GlideMix asks glidemix.com instead, by itself, on Mac and Windows.</li>
+<li><b>Did an earlier version show an update error?</b> Download this version once from <a href="https://glidemix.com/download">glidemix.com/download</a> and install it over the old one. Your mixes, library, settings and licence stay. From then on the second address is used when it is needed. The installer itself still comes from GitHub.</li>
+</ul>
+<p>Nothing else has changed.</p>
+<p><b>Your licence covers it</b>: every Beta version is included.</p>
+<p>Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
+<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.8.2.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.2-x64-setup.exe` · source `GlideMix-2.8.2-source.tar.xz` (GPL).</p>]]></description>
+      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.8.2/GlideMix-Beta-v2.8.2.dmg" sparkle:edSignature="juzip5wy1b8X/77PNtpAgYZRoLN7mtT1emBlT+Nb2Kq+LB0/bZdeMelZ8OjwtU+KtTuHnCpXK/wrN+/XqxJoDQ==" length="605185390" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>GlideMix 2.8.1</title>
       <pubDate>Thu, 31 Dec 2026 13:47:45 +0000</pubDate>
       <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.8.1</link>

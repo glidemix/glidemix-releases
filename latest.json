@@ -1,23 +1,23 @@
 {
- "tag_name": "v2.8.1",
- "html_url": "https://github.com/glidemix/glidemix-releases/releases/tag/v2.8.1",
- "published_at": "2026-12-31T13:47:45Z",
- "body": "## GlideMix Studio Beta v2.8.1 · Two fixes\n\n**Fixed**\n\n- **Your mix starts at 0:00**: when you added new songs and then one that was already analysed, the mix could start with minutes of silence and the songs changed places. Now they stay in the order you added them. A mix you saved with a silent start is not changed.\n- **Names keep their first word**: in some Preferences pages the page jumped at the first click, and a name with spaces, for example the stream name in Live broadcasting, lost its first word.\n\n**Your licence covers it**: every Beta version is included.\n\nEverything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).\n\n**Downloads:** macOS (Apple Silicon) `GlideMix-Beta-v2.8.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.1-x64-setup.exe` · source `GlideMix-2.8.1-source.tar.xz` (GPL).\n",
+ "tag_name": "v2.8.2",
+ "html_url": "https://github.com/glidemix/glidemix-releases/releases/tag/v2.8.2",
+ "published_at": "2027-01-01T14:01:20Z",
+ "body": "## GlideMix Studio Beta v2.8.2 · More reliable updates\n\nThis update is about the updater only.\n\n- **A second address for updates**: GlideMix looks for new versions on GitHub. When your computer could not reach it, \"Check for update\" only showed an error. Now GlideMix asks glidemix.com instead, by itself, on Mac and Windows.\n- **Did an earlier version show an update error?** Download this version once from [glidemix.com/download](https://glidemix.com/download) and install it over the old one. Your mixes, library, settings and licence stay. From then on the second address is used when it is needed. The installer itself still comes from GitHub.\n\nNothing else has changed.\n\n**Your licence covers it**: every Beta version is included.\n\nEverything in detail is in the [changelog](https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md).\n\n**Downloads:** macOS (Apple Silicon) `GlideMix-Beta-v2.8.2.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.2-x64-setup.exe` · source `GlideMix-2.8.2-source.tar.xz` (GPL).\n",
  "assets": [
   {
-   "name": "GlideMix-2.8.1-source.tar.xz",
-   "size": 72596308,
-   "browser_download_url": "https://github.com/glidemix/glidemix-releases/releases/download/v2.8.1/GlideMix-2.8.1-source.tar.xz"
+   "name": "GlideMix-2.8.2-source.tar.xz",
+   "size": 72605472,
+   "browser_download_url": "https://github.com/glidemix/glidemix-releases/releases/download/v2.8.2/GlideMix-2.8.2-source.tar.xz"
   },
   {
-   "name": "GlideMix-Beta-v2.8.1-x64-setup.exe",
-   "size": 506623731,
-   "browser_download_url": "https://github.com/glidemix/glidemix-releases/releases/download/v2.8.1/GlideMix-Beta-v2.8.1-x64-setup.exe"
+   "name": "GlideMix-Beta-v2.8.2-x64-setup.exe",
+   "size": 506680504,
+   "browser_download_url": "https://github.com/glidemix/glidemix-releases/releases/download/v2.8.2/GlideMix-Beta-v2.8.2-x64-setup.exe"
   },
   {
-   "name": "GlideMix-Beta-v2.8.1.dmg",
-   "size": 605186413,
-   "browser_download_url": "https://github.com/glidemix/glidemix-releases/releases/download/v2.8.1/GlideMix-Beta-v2.8.1.dmg"
+   "name": "GlideMix-Beta-v2.8.2.dmg",
+   "size": 605185390,
+   "browser_download_url": "https://github.com/glidemix/glidemix-releases/releases/download/v2.8.2/GlideMix-Beta-v2.8.2.dmg"
   }
  ]
 }
