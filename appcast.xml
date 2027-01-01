@@ -24,23 +24,5 @@
 <p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.8.2.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.2-x64-setup.exe` · source `GlideMix-2.8.2-source.tar.xz` (GPL).</p>]]></description>
       <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.8.2/GlideMix-Beta-v2.8.2.dmg" sparkle:edSignature="juzip5wy1b8X/77PNtpAgYZRoLN7mtT1emBlT+Nb2Kq+LB0/bZdeMelZ8OjwtU+KtTuHnCpXK/wrN+/XqxJoDQ==" length="605185390" type="application/octet-stream"/>
     </item>
-    <item>
-      <title>GlideMix 2.8.1</title>
-      <pubDate>Thu, 31 Dec 2026 13:47:45 +0000</pubDate>
-      <link>https://github.com/glidemix/glidemix-releases/releases/tag/v2.8.1</link>
-      <sparkle:version>2.8.1</sparkle:version>
-      <sparkle:shortVersionString>2.8.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<h2>GlideMix Studio Beta v2.8.1 · Two fixes</h2>
-<h3>Fixed</h3>
-<ul>
-<li><b>Your mix starts at 0:00</b>: when you added new songs and then one that was already analysed, the mix could start with minutes of silence and the songs changed places. Now they stay in the order you added them. A mix you saved with a silent start is not changed.</li>
-<li><b>Names keep their first word</b>: in some Preferences pages the page jumped at the first click, and a name with spaces, for example the stream name in Live broadcasting, lost its first word.</li>
-</ul>
-<p><b>Your licence covers it</b>: every Beta version is included.</p>
-<p>Everything in detail is in the <a href="https://github.com/glidemix/glidemix-releases/blob/main/CHANGELOG.md">changelog</a>.</p>
-<p><b>Downloads:</b> macOS (Apple Silicon) `GlideMix-Beta-v2.8.1.dmg` · Windows 10/11 (64-bit) `GlideMix-Beta-v2.8.1-x64-setup.exe` · source `GlideMix-2.8.1-source.tar.xz` (GPL).</p>]]></description>
-      <enclosure url="https://github.com/glidemix/glidemix-releases/releases/download/v2.8.1/GlideMix-Beta-v2.8.1.dmg" sparkle:edSignature="nyOqaka4EjOInpNAB8wv4/3oSzhTksX9a7iMf3a4g7ax/Am2mYvKVfK/A9k7nur8t7KCftfeaTGHxu3R7oHWCQ==" length="605186413" type="application/octet-stream"/>
-    </item>
   </channel>
 </rss>
