@@ -8,6 +8,9 @@ Installers and detailed notes for every public version are on the [Releases](../
 
 ## Public versions
 
+### v2.8.2 Beta · 1 Jan 2027
+- **More reliable updates:** the app asked only GitHub for new versions. When a computer could not reach it, "Check for update" showed an error and the daily check found nothing. Now it asks glidemix.com when GitHub does not answer, on Mac and Windows. The installers themselves still come from GitHub.
+
 ### v2.8.1 Beta · 31 Dec 2026
 - **Fixed, start of the mix:** songs still being analysed, followed by a song that was already analysed, could give a mix with minutes of silence at the start and the songs in another order. The finished song was taken for the whole mix and the waiting ones were put behind it. Now the waiting songs keep their place in front, and the mix starts at 0:00 with the first one. Mixes saved with a silent start are not changed.
 - **Fixed, Preferences:** on several pages (Live broadcasting, Music library, Audio, Appearance and others) the first click could make the page jump and take the keyboard away from a text field, so a name with spaces lost its first word. The page now scrolls by itself only when you move with the keyboard.

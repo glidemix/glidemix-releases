@@ -68,6 +68,10 @@ disco, old records) are bent onto the grid beat by beat, so they stay locked all
 - 288 songs in **4 min 42 s** on our test Mac (rekordbox 7 on the same songs: about 20 minutes). The same tempo as rekordbox on 98% of 200 test songs.
 - A **status line** at the bottom shows what GlideMix is doing ("Analysing 7 of 20 · about 1 minute left", with a progress bar and Stop), explains any button you hover over, and tells you when a new version is out.
 
+**New in 2.8.2: more reliable updates**
+
+- **A second address for updates:** GlideMix looks for new versions on GitHub. When your computer could not reach it, "Check for update" only showed an error. Now GlideMix asks glidemix.com instead, by itself, on Mac and Windows.
+
 **Fixed in 2.8.1: a mix that starts at 0:00, names that keep every word**
 
 - **Your mix starts at 0:00:** when you added new songs and then one that was already analysed, the mix could start with minutes of silence and the songs changed places. Now they stay in the order you added them.
@@ -793,6 +797,7 @@ We don't provide help for this process and can't support the end result. If you 
 
 GlideMix checks for new versions by itself and shows what's new.
 You can also use **Help → Check for update**. On the Mac, updates install with one click.
+It asks GitHub first and, since 2.8.2, glidemix.com when GitHub does not answer. If an update fails, [download the new version](https://glidemix.com/download) and install it over the old one.
 
 ## Community
 
